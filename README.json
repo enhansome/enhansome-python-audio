@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-03-19T21:32:30Z",
-            "open_issues": 438,
+            "open_issues": 437,
             "owner": "jiaaro",
             "repo": "pydub",
-            "stars": 9807,
+            "stars": 9809,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -40,7 +40,7 @@
             "open_issues": 151,
             "owner": "spotify",
             "repo": "pedalboard",
-            "stars": 6526,
+            "stars": 6530,
             "topics": [
               "audio",
               "audio-processing",
@@ -70,11 +70,11 @@
             "id": 90321822,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-30T11:36:19Z",
+            "last_commit": "2026-12-02T11:39:40Z",
             "open_issues": 347,
             "owner": "pytorch",
             "repo": "audio",
-            "stars": 2974,
+            "stars": 2975,
             "topics": [
               "audio",
               "audio-processing",
@@ -103,7 +103,7 @@
             "open_issues": 34,
             "owner": "sergree",
             "repo": "matchering",
-            "stars": 2747,
+            "stars": 2749,
             "topics": [
               "audio",
               "docker-image",
@@ -140,10 +140,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-04-13T22:04:14Z",
-            "open_issues": 65,
+            "open_issues": 64,
             "owner": "iver56",
             "repo": "audiomentations",
-            "stars": 2330,
+            "stars": 2331,
             "topics": [
               "audio",
               "audio-data-augmentation",
@@ -198,7 +198,7 @@
             "open_issues": 205,
             "owner": "spatialaudio",
             "repo": "python-sounddevice",
-            "stars": 1288,
+            "stars": 1290,
             "topics": [
               "audio",
               "portaudio",
@@ -258,7 +258,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-24T10:53:24Z",
-            "open_issues": 145,
+            "open_issues": 147,
             "owner": "bastibe",
             "repo": "python-soundfile",
             "stars": 872,
@@ -279,7 +279,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-04-09T14:33:08Z",
-            "open_issues": 54,
+            "open_issues": 56,
             "owner": "beetbox",
             "repo": "audioread",
             "stars": 539,
@@ -412,11 +412,11 @@
             "id": 6309729,
             "language": "Python",
             "license": "ISC",
-            "last_commit": "2026-12-01T00:13:30Z",
-            "open_issues": 45,
+            "last_commit": "2026-12-02T17:38:38Z",
+            "open_issues": 46,
             "owner": "librosa",
             "repo": "librosa",
-            "stars": 9297,
+            "stars": 9325,
             "topics": [
               "audio",
               "dsp",
@@ -473,7 +473,7 @@
             "open_issues": 449,
             "owner": "MTG",
             "repo": "essentia",
-            "stars": 3826,
+            "stars": 3827,
             "topics": [
               "audio",
               "audio-analysis",
@@ -580,7 +580,7 @@
             "open_issues": 87,
             "owner": "CPJKU",
             "repo": "madmom",
-            "stars": 1747,
+            "stars": 1748,
             "topics": [
               "audio-analysis",
               "cython",
@@ -638,8 +638,8 @@
             "id": 205777020,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-05-21T00:17:23Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-02T09:50:34Z",
+            "open_issues": 21,
             "owner": "KinWaiCheuk",
             "repo": "nnAudio",
             "stars": 1133,
@@ -670,8 +670,8 @@
             "id": 11929631,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-12T16:20:56Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-01T20:19:30Z",
+            "open_issues": 45,
             "owner": "mir-evaluation",
             "repo": "mir_eval",
             "stars": 720,
@@ -754,7 +754,7 @@
             "open_issues": 69,
             "owner": "LAION-AI",
             "repo": "CLAP",
-            "stars": 2364,
+            "stars": 2366,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -851,10 +851,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-31T17:19:19Z",
-                "open_issues": 194,
+                "open_issues": 193,
                 "owner": "openai",
                 "repo": "whisper",
-                "stars": 113879,
+                "stars": 114016,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:16:30.025Z"
@@ -872,10 +872,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-25T18:03:50Z",
-                "open_issues": 34,
+                "open_issues": 35,
                 "owner": "SYSTRAN",
                 "repo": "faster-whisper",
-                "stars": 27146,
+                "stars": 27185,
                 "topics": [
                   "deep-learning",
                   "inference",
@@ -905,7 +905,7 @@
                 "open_issues": 233,
                 "owner": "m-bain",
                 "repo": "whisperX",
-                "stars": 26324,
+                "stars": 26423,
                 "topics": [
                   "asr",
                   "speech",
@@ -928,8 +928,8 @@
                 "id": 206138137,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T14:50:16Z",
-                "open_issues": 606,
+                "last_commit": "2026-12-02T11:43:37Z",
+                "open_issues": 605,
                 "owner": "alphacep",
                 "repo": "vosk-api",
                 "stars": 15302,
@@ -974,7 +974,7 @@
                 "open_issues": 212,
                 "owner": "speechbrain",
                 "repo": "speechbrain",
-                "stars": 11957,
+                "stars": 11960,
                 "topics": [
                   "asr",
                   "audio",
@@ -1012,11 +1012,11 @@
                 "id": 53344691,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:36:36Z",
-                "open_issues": 44,
+                "last_commit": "2026-12-02T14:08:59Z",
+                "open_issues": 45,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10860,
+                "stars": 10864,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -1045,8 +1045,8 @@
                 "id": 19057465,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T04:52:47Z",
-                "open_issues": 317,
+                "last_commit": "2026-12-01T13:24:52Z",
+                "open_issues": 316,
                 "owner": "Uberi",
                 "repo": "speech_recognition",
                 "stars": 9013,
@@ -1082,7 +1082,7 @@
                 "open_issues": 3,
                 "owner": "coqui-ai",
                 "repo": "TTS",
-                "stars": 46289,
+                "stars": 46295,
                 "topics": [
                   "deep-learning",
                   "glow-tts",
@@ -1183,7 +1183,7 @@
             "open_issues": 280,
             "owner": "deezer",
             "repo": "spleeter",
-            "stars": 28545,
+            "stars": 28548,
             "topics": [
               "audio-processing",
               "bass",
@@ -1215,7 +1215,7 @@
             "open_issues": 275,
             "owner": "facebookresearch",
             "repo": "demucs",
-            "stars": 10434,
+            "stars": 10432,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1265,7 +1265,7 @@
             "open_issues": 36,
             "owner": "nomadkaraoke",
             "repo": "python-audio-separator",
-            "stars": 1524,
+            "stars": 1527,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1313,7 +1313,7 @@
             "open_issues": 68,
             "owner": "spotify",
             "repo": "basic-pitch",
-            "stars": 6150,
+            "stars": 6161,
             "topics": [
               "audio",
               "lightweight",
@@ -1345,7 +1345,7 @@
             "open_issues": 53,
             "owner": "magenta",
             "repo": "mt3",
-            "stars": 1779,
+            "stars": 1781,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1418,7 +1418,7 @@
             "open_issues": 16,
             "owner": "qiuqiangkong",
             "repo": "piano_transcription_inference",
-            "stars": 506,
+            "stars": 507,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1445,7 +1445,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23986,
+            "stars": 23992,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1508,7 +1508,7 @@
             "open_issues": 134,
             "owner": "Stability-AI",
             "repo": "stable-audio-tools",
-            "stars": 3921,
+            "stars": 3923,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1584,7 +1584,7 @@
             "open_issues": 149,
             "owner": "mido",
             "repo": "mido",
-            "stars": 1662,
+            "stars": 1663,
             "topics": [
               "midi",
               "midifile",
@@ -1725,10 +1725,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-18T01:26:36Z",
-            "open_issues": 180,
+            "open_issues": 181,
             "owner": "cuthbertLab",
             "repo": "music21",
-            "stars": 2638,
+            "stars": 2642,
             "topics": []
           },
           "first_seen": "2026-11-07T02:18:40.620Z"
@@ -1749,7 +1749,7 @@
             "open_issues": 38,
             "owner": "craffel",
             "repo": "pretty-midi",
-            "stars": 1056,
+            "stars": 1057,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -1815,8 +1815,8 @@
             "id": 56831251,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:40:01Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-02T10:53:57Z",
+            "open_issues": 10,
             "owner": "yuma-m",
             "repo": "pychord",
             "stars": 292,
@@ -1843,7 +1843,7 @@
             "open_issues": 32,
             "owner": "MarkCWirt",
             "repo": "MIDIUtil",
-            "stars": 275,
+            "stars": 276,
             "topics": [
               "midi",
               "python"
@@ -1988,7 +1988,7 @@
             "open_issues": 194,
             "owner": "Rapptz",
             "repo": "discord.py",
-            "stars": 16216,
+            "stars": 16221,
             "topics": [
               "bot",
               "discord",
@@ -2013,11 +2013,11 @@
             "id": 827590,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:48:55Z",
-            "open_issues": 697,
+            "last_commit": "2026-12-02T08:14:33Z",
+            "open_issues": 696,
             "owner": "beetbox",
             "repo": "beets",
-            "stars": 16007,
+            "stars": 16016,
             "topics": [
               "cli",
               "hacktoberfest",
@@ -2074,7 +2074,7 @@
             "open_issues": 174,
             "owner": "mopidy",
             "repo": "mopidy",
-            "stars": 8616,
+            "stars": 8618,
             "topics": [
               "mopidy",
               "music-player",
@@ -2099,7 +2099,7 @@
             "open_issues": 64,
             "owner": "spotipy-dev",
             "repo": "spotipy",
-            "stars": 5487,
+            "stars": 5486,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -2117,10 +2117,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-28T18:10:41Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "PyAV-Org",
             "repo": "PyAV",
-            "stars": 3352,
+            "stars": 3354,
             "topics": [
               "cython",
               "ffmpeg",
@@ -2199,7 +2199,7 @@
             "open_issues": 11,
             "owner": "coderholic",
             "repo": "pyradio",
-            "stars": 1102,
+            "stars": 1103,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -2323,7 +2323,7 @@
             "open_issues": 7,
             "owner": "MTG",
             "repo": "freesound-python",
-            "stars": 159,
+            "stars": 160,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -2352,7 +2352,7 @@
                 "open_issues": 4,
                 "owner": "karolpiczak",
                 "repo": "ESC-50",
-                "stars": 1913,
+                "stars": 1914,
                 "topics": [
                   "audio",
                   "dataset",
@@ -2413,7 +2413,7 @@
                 "open_issues": 15,
                 "owner": "mdeff",
                 "repo": "fma",
-                "stars": 2690,
+                "stars": 2692,
                 "topics": [
                   "dataset",
                   "deep-learning",
@@ -2513,7 +2513,7 @@
                 "open_issues": 2,
                 "owner": "gabolsgabs",
                 "repo": "DALI",
-                "stars": 386,
+                "stars": 387,
                 "topics": [
                   "dataset",
                   "deep-learning",
@@ -2594,10 +2594,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-31T17:19:19Z",
-            "open_issues": 194,
+            "open_issues": 193,
             "owner": "openai",
             "repo": "whisper",
-            "stars": 113879,
+            "stars": 114016,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -2618,7 +2618,7 @@
             "open_issues": 403,
             "owner": "facebookresearch",
             "repo": "audiocraft",
-            "stars": 23986,
+            "stars": 23992,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:30.025Z"
@@ -2628,7 +2628,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:08:19.483Z",
+    "last_updated": "2026-12-02T17:47:23.375Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Python resources related to audio and music",
